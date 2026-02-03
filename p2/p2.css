@@ -1,0 +1,48 @@
+body{
+    background-color: rgb(227, 231, 235);
+    align-content: center;
+    
+}
+.container{
+    background-color:white;
+    margin:auto;
+    width: 40%;
+    height: 60%;
+    padding: 20px;
+    border-radius: 8px;
+    position:relative
+    
+}
+.recipe{
+    position: absolute;
+    color: white;
+    right: 10px;
+    background-color: rgb(227, 93, 93);
+    padding: 7px;
+    border-radius: 20px;
+}
+.msr{
+    display: flex;
+    gap: 20px;
+}
+h2{
+    border-left:3px red solid;
+    padding-left: 10px;
+}
+ul li{
+    list-style-type: none;
+    content: ✔;
+    border-bottom: 2pxsolid black;
+    padding: auto 20px;   
+}
+ul li::before{
+    
+    color: red;
+    margin-left:;
+}
+.last{
+    background-color: rgb(191, 208, 241);
+    border-radius: 8px;
+    align-self: auto;
+    
+}
